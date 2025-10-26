@@ -76,6 +76,7 @@ header {
     display: flex;
     padding: 10px;
     background-color: #8282823b;
+	backdrop-filter: blur(6px);
     justify-content: space-around;
     align-items: center;
     box-shadow: 7px 5px 15px -4px rgba(0, 0, 0, 0.75);
